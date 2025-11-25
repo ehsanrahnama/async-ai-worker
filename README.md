@@ -1,6 +1,6 @@
-# AsyncBrain
+# Async AI Worker
 
-AsyncBrain is a scalable asynchronous task processing system designed to handle heavy computational workloads, such as deep learning inference, without blocking the main application. It utilizes FastAPI for a responsive REST API, RabbitMQ for reliable message queuing, and a dedicated background worker to process tasks asynchronously, ensuring high performance and responsiveness.
+This repo is a scalable asynchronous task processing system designed to handle heavy computational workloads, such as deep learning inference, without blocking the main application. It utilizes FastAPI for a responsive REST API, RabbitMQ for reliable message queuing, and a dedicated background worker to process tasks asynchronously, ensuring high performance and responsiveness.
 
 ## Handling Deep Learning Tasks in Event Loop
 

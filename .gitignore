@@ -6,3 +6,7 @@ __pycache__
 files
 
 *.txt
+*.jpg
+*.jpeg
+*.png
+*.gif
